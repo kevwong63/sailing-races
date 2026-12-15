@@ -1,14 +1,11 @@
-[
-  {
-    "name": "Axiom race - 17 October 2026",
-    "file": "races/race-2026-10-17.json"
-  },
-  {
-    "name": "Axiom race - 24 October 2026",
-    "file": "races/race-2026-10-24.json"
-  },
-  {
-    "name": "Axiom race - 31 October 2026",
-    "file": "races/race-2026-10-31.json"
-  }
-]
+{
+  "races": [
+    {
+      "id": "2026-12-12",
+      "title": "12 December 2026 \u2014 Race",
+      "files": [
+        "recordings/20261212/skserver.log",
+      ]
+    }
+  ]
+}
